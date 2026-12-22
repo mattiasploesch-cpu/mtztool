@@ -10,7 +10,7 @@
     "android": "16",
     "appVersion": "2.1.0null",
     "versionCode": 20100,
-    "registeredAt": "2026-12-02T16:23:14Z"
+    "registeredAt": "2026-12-22T07:10:44Z"
   },
   "settings": {
     "app": "at.libmatti.mtztool",
@@ -52,6 +52,6 @@
     "githubLogin": "mattiasploesch-cpu",
     "googleAccount": ""
   },
-  "logs": "2026-12-02 17:22:48 [INFO] Remote-Konfiguration geladen: stable, Patches=true, Sync=true.\n2026-12-02 17:22:53 [INFO] Update verfügbar: 2.3.6 (stable).\n2026-12-02 17:22:55 [SUCCESS] Cloud-Backup als PR #50 angelegt: https:\/\/github.com\/mattiasploesch-cpu\/mtztool\/pull\/50\n2026-12-02 17:23:07 [INFO] Remote-Konfiguration geladen: stable, Patches=true, Sync=true.",
-  "updatedAt": "2026-12-02T16:23:14Z"
+  "logs": "2026-12-22 08:10:43 [INFO] Remote-Konfiguration geladen: stable, Patches=true, Sync=true.",
+  "updatedAt": "2026-12-22T07:10:44Z"
 }
